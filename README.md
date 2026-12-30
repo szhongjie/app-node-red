@@ -1,4 +1,5 @@
 # Home Assistant Community App: Node-RED
+homeassistant 应用仓库地址 https://github.com/szhongjie/app-node-red#nodered-5.0.12
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
